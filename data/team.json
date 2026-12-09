@@ -12,7 +12,7 @@
   },
   {
     "part": 2,
-    "name": "Mohamed Mahmoud Salem Salem Helil",
+    "name": "Mohamed Mahmoud Salem",
     "studentId": "23012077",
     "title": "Products API",
     "summary": "The URLs that return the catalogue, and the catalogue itself",
@@ -23,7 +23,7 @@
   },
   {
     "part": 3,
-    "name": "Moaz Ibrahim Sayed Ahmed",
+    "name": "Moaz Ibrahim Sayed",
     "studentId": "23014878",
     "title": "Orders & stats API",
     "summary": "Placing an order, checking stock, and the admin numbers",
@@ -45,7 +45,7 @@
   },
   {
     "part": 5,
-    "name": "Ahmed Nasser Ahmed Abdel Wahab",
+    "name": "Ahmed Nasser Ahmed",
     "studentId": "23012784",
     "title": "Home & team pages",
     "summary": "The landing page and this page",
@@ -60,7 +60,7 @@
   },
   {
     "part": 6,
-    "name": "Ali Mahmoud Eissa Ahmed",
+    "name": "Ali Mahmoud Eissa",
     "studentId": "23019185",
     "title": "Shop & product pages",
     "summary": "Filtering, sorting, and choosing a colour and size",
@@ -88,7 +88,7 @@
   },
   {
     "part": 8,
-    "name": "Moaz Fathallah Taha El-Nouny",
+    "name": "Moaz Fathallah Taha",
     "studentId": "23013846",
     "title": "Admin dashboard",
     "summary": "Sales numbers, the revenue chart and the latest orders",
