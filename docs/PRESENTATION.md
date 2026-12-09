@@ -16,6 +16,7 @@ Browser ── fetch('/api/products') ──▶ Express route ──▶ data in 
 ---
 
 ## Part 1 · Server & data
+**Presented by:** Seif Emad Taha (202205363)
 **Files:** `server.js`, `data/store.js`
 
 **In one line:** starts the web server, serves the website files, and connects each API URL to its route file.
@@ -33,6 +34,7 @@ Browser ── fetch('/api/products') ──▶ Express route ──▶ data in 
 - *How does it run online?* Vercel imports the exported `app` and runs it as a serverless function.
 
 ## Part 2 · Products API
+**Presented by:** Mohamed Mahmoud Salem Salem Helil (23012077)
 **Files:** `routes/products.js`, `data/products.json`
 
 **In one line:** returns the catalogue as JSON, either all products, filtered ones, or a single product.
@@ -48,6 +50,7 @@ Browser ── fetch('/api/products') ──▶ Express route ──▶ data in 
 - *Demo it:* open `/api/products?category=Bags` in the browser.
 
 ## Part 3 · Orders & stats API
+**Presented by:** Moaz Ibrahim Sayed Ahmed (23014878)
 **Files:** `routes/orders.js`, `routes/stats.js`
 
 **In one line:** checks and saves orders, and calculates the numbers on the admin dashboard.
@@ -65,6 +68,7 @@ Browser ── fetch('/api/products') ──▶ Express route ──▶ data in 
 - *What if two people buy the last item?* The stock check runs on the server for each order, so the second order is rejected.
 
 ## Part 4 · Design system & layout
+**Presented by:** Mohamed Salah El-Nahas (23013308)
 **Files:** `public/css/base.css`, `public/js/common.js`
 
 **In one line:** the shared look (colours, fonts, buttons) and the shared code on every page (header, footer, bag, product card).
@@ -83,6 +87,7 @@ Browser ── fetch('/api/products') ──▶ Express route ──▶ data in 
 - *Is it responsive?* Yes. `@media` rules change the grid columns on smaller screens.
 
 ## Part 5 · Home & team pages
+**Presented by:** Ahmed Nasser Ahmed Abdel Wahab (23012784)
 **Files:** `public/index.html`, `public/team.html`, `public/js/home.js`, `public/js/team.js`, `public/css/home.css`, `routes/team.js`
 
 **In one line:** the landing page, with the hero, categories and product rows, plus the team page.
@@ -94,6 +99,7 @@ Browser ── fetch('/api/products') ──▶ Express route ──▶ data in 
 4. `home.css` uses CSS Grid. The category section is a "bento" layout where the first tile spans two rows.
 
 ## Part 6 · Shop & product pages
+**Presented by:** Ali Mahmoud Eissa Ahmed (23019185)
 **Files:** `public/shop.html`, `public/product.html`, `public/js/shop.js`, `public/js/product.js`, `public/css/shop.css`
 
 **In one line:** lists products with filters and sorting, and lets you choose a colour and size.
@@ -110,6 +116,7 @@ Browser ── fetch('/api/products') ──▶ Express route ──▶ data in 
 4. "Add to bag" calls `addToBag()` from `common.js`.
 
 ## Part 7 · Bag & checkout
+**Presented by:** Mostafa Amer Abdel Samie (23012732)
 **Files:** `public/cart.html`, `public/checkout.html`, `public/js/cart.js`, `public/js/checkout.js`, `public/css/cart.css`
 
 **In one line:** shows the bag, changes quantities, and sends the order to the server.
@@ -124,6 +131,7 @@ Browser ── fetch('/api/products') ──▶ Express route ──▶ data in 
 - *Why validate twice?* Browser checks are for a fast, friendly message. Anyone can skip them, so the server always checks again.
 
 ## Part 8 · Admin dashboard
+**Presented by:** Moaz Fathallah Taha El-Nouny (23013846)
 **Files:** `public/admin.html`, `public/js/admin.js`, `public/css/admin.css`
 
 **In one line:** the store owner's view, with revenue, orders, a revenue chart, top products, low stock and the latest orders.

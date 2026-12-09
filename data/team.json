@@ -1,8 +1,8 @@
 [
   {
     "part": 1,
-    "name": "",
-    "studentId": "",
+    "name": "Seif Emad Taha",
+    "studentId": "202205363",
     "title": "Server & data",
     "summary": "How the backend starts, serves the site and loads the data",
     "files": [
@@ -12,8 +12,8 @@
   },
   {
     "part": 2,
-    "name": "",
-    "studentId": "",
+    "name": "Mohamed Mahmoud Salem Salem Helil",
+    "studentId": "23012077",
     "title": "Products API",
     "summary": "The URLs that return the catalogue, and the catalogue itself",
     "files": [
@@ -23,8 +23,8 @@
   },
   {
     "part": 3,
-    "name": "",
-    "studentId": "",
+    "name": "Moaz Ibrahim Sayed Ahmed",
+    "studentId": "23014878",
     "title": "Orders & stats API",
     "summary": "Placing an order, checking stock, and the admin numbers",
     "files": [
@@ -34,8 +34,8 @@
   },
   {
     "part": 4,
-    "name": "",
-    "studentId": "",
+    "name": "Mohamed Salah El-Nahas",
+    "studentId": "23013308",
     "title": "Design system & layout",
     "summary": "Colours, fonts, buttons, header, footer, product card, the bag",
     "files": [
@@ -45,8 +45,8 @@
   },
   {
     "part": 5,
-    "name": "",
-    "studentId": "",
+    "name": "Ahmed Nasser Ahmed Abdel Wahab",
+    "studentId": "23012784",
     "title": "Home & team pages",
     "summary": "The landing page and this page",
     "files": [
@@ -60,8 +60,8 @@
   },
   {
     "part": 6,
-    "name": "",
-    "studentId": "",
+    "name": "Ali Mahmoud Eissa Ahmed",
+    "studentId": "23019185",
     "title": "Shop & product pages",
     "summary": "Filtering, sorting, and choosing a colour and size",
     "files": [
@@ -74,8 +74,8 @@
   },
   {
     "part": 7,
-    "name": "",
-    "studentId": "",
+    "name": "Mostafa Amer Abdel Samie",
+    "studentId": "23012732",
     "title": "Bag & checkout",
     "summary": "Changing quantities and sending the order to the server",
     "files": [
@@ -88,8 +88,8 @@
   },
   {
     "part": 8,
-    "name": "",
-    "studentId": "",
+    "name": "Moaz Fathallah Taha El-Nouny",
+    "studentId": "23013846",
     "title": "Admin dashboard",
     "summary": "Sales numbers, the revenue chart and the latest orders",
     "files": [
