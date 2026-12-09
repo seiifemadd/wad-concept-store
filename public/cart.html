@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<!-- cart.html — PART 7 · Bag & checkout -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your bag — BALENCIAGA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/cart.css">
+</head>
+<body>
+  <main>
+    <section class="page-head">
+      <p class="eyebrow" id="count"></p>
+      <h1 class="t-h1">Your bag</h1>
+    </section>
+
+    <div class="two-col">
+      <div class="card" id="lines"></div>
+
+      <aside class="card summary">
+        <p class="eyebrow">Summary</p>
+        <div class="summary-row"><span>Subtotal</span><span class="t-num" id="subtotal">—</span></div>
+        <div class="summary-row"><span>Shipping</span><span class="t-num">EGP 120</span></div>
+        <div class="summary-row total"><span>Total</span><span class="t-num" id="total">—</span></div>
+        <a href="/checkout.html" class="btn btn-block" id="checkout">Checkout</a>
+      </aside>
+    </div>
+  </main>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<!-- index.html — PART 5 · Home & team pages -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BALENCIAGA — Concept Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/home.css">
+</head>
+<body>
+  <main>
+    <!-- Hero: a dark text panel next to the signature product -->
+    <section class="hero">
+      <div class="hero-text reveal">
+        <p class="eyebrow">Winter 2026 Collection</p>
+        <h1 class="t-hero">Built heavy.<br><span class="t-turn">Worn light.</span></h1>
+        <p class="t-body">Oversized soles, washed cotton and sharp tailoring. The FW26 collection is now in store, delivered anywhere in Egypt.</p>
+        <div class="hero-actions">
+          <a href="/shop.html" class="btn btn-light">Shop the collection</a>
+          <a href="/shop.html?category=Sneakers" class="btn" style="border:1px solid #3a4247">Sneakers</a>
+        </div>
+      </div>
+      <a href="/product.html?id=triple-s-sneakers" class="hero-visual reveal">
+        <img src="/images/triple-s-sneakers.webp" alt="Triple S Sneakers">
+        <div class="tag">
+          <span><span class="eyebrow">Icon</span>&nbsp;&nbsp;Triple S Sneakers</span>
+          <span class="t-num">EGP 6,500</span>
+        </div>
+      </a>
+    </section>
+
+    <!-- Categories: one large tile, four small ones -->
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Categories</p>
+          <h2 class="t-h2">Shop by category</h2>
+        </div>
+        <a href="/shop.html" class="link-arrow">View all →</a>
+      </div>
+      <div class="categories">
+        <a href="/shop.html?category=Sneakers" class="category reveal">
+          <img src="/images/track-shirt-trainers.webp" alt="">
+          <div class="label-row"><span>Sneakers</span><span class="muted">→</span></div>
+        </a>
+        <a href="/shop.html?category=Ready to Wear" class="category reveal">
+          <img src="/images/graphic-print-short-sleeve-hoodie.webp" alt="">
+          <div class="label-row"><span>Ready to Wear</span><span class="muted">→</span></div>
+        </a>
+        <a href="/shop.html?category=Boots" class="category reveal">
+          <img src="/images/strike-lace-up-ankle-boots.webp" alt="">
+          <div class="label-row"><span>Boots</span><span class="muted">→</span></div>
+        </a>
+        <a href="/shop.html?category=Bags" class="category reveal">
+          <img src="/images/rodeo-small-linen-and-leather-tote.webp" alt="">
+          <div class="label-row"><span>Bags</span><span class="muted">→</span></div>
+        </a>
+        <a href="/shop.html?category=Accessories" class="category reveal">
+          <img src="/images/0096-sunglasses.webp" alt="">
+          <div class="label-row"><span>Accessories</span><span class="muted">→</span></div>
+        </a>
+      </div>
+    </section>
+
+    <!-- New arrivals: filled in by home.js -->
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">New in</p>
+          <h2 class="t-h2">FW26 <span class="t-turn">— just landed</span></h2>
+        </div>
+        <a href="/shop.html?collection=FW26" class="link-arrow">Shop FW26 →</a>
+      </div>
+      <div class="grid" id="new-in"></div>
+    </section>
+
+    <!-- Bestsellers: filled in by home.js -->
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Core</p>
+          <h2 class="t-h2">Everyday essentials</h2>
+        </div>
+      </div>
+      <div class="grid" id="essentials"></div>
+    </section>
+
+    <!-- Service promises -->
+    <section class="section perks">
+      <div class="card reveal">
+        <p class="eyebrow">Delivery</p>
+        <p class="t-title" style="margin-top:14px">2–4 days across Egypt</p>
+        <p class="t-body">Flat EGP 120 shipping on every order.</p>
+      </div>
+      <div class="card reveal">
+        <p class="eyebrow">Payment</p>
+        <p class="t-title" style="margin-top:14px">Cash on delivery</p>
+        <p class="t-body">Pay when your order arrives at your door.</p>
+      </div>
+      <div class="card reveal">
+        <p class="eyebrow">Returns</p>
+        <p class="t-title" style="margin-top:14px">14-day returns</p>
+        <p class="t-body">Not the right fit? Send it back within two weeks.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>

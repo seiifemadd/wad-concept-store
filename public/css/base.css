@@ -1,0 +1,248 @@
+/* base.css — PART 4 · Design system & layout
+   Shared by every page. Each page also loads its own small stylesheet
+   (home.css, shop.css, cart.css, admin.css).
+
+   Design language borrowed from seif.business: an off-white page with pure-white
+   surfaces on top, slate "black", Inter for headlines, Geist for UI and numbers,
+   tight letter-spacing on big type, tiny uppercase labels, pill buttons. */
+
+/* ── 1. Design tokens ───────────────────────────────────────────── */
+:root {
+  --bg: #f3f5f6;      /* page */
+  --bg2: #ffffff;     /* cards and surfaces — lighter than the page */
+  --bg3: #eaeded;     /* subtle fills */
+  --line: #e1e5e7;    /* hairlines */
+  --line2: #cbd1d4;   /* stronger hairlines / hover */
+  --ink: #1b2125;     /* main text, a very dark slate rather than pure black */
+  --ink2: #5a646a;    /* secondary text */
+  --ink3: #8d959a;    /* decorative text only */
+  --sage: #4f6a66;    /* the one accent */
+  --clay: #9a5f58;    /* errors / sold out */
+  --glass: rgba(243, 245, 246, 0.72);
+
+  --r-hero: 24px;
+  --r-card: 16px;
+  --r-btn: 12px;
+  --r-pill: 999px;
+
+  --font-display: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-ui: "Geist", -apple-system, BlinkMacSystemFont, sans-serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --nav-h: 64px;
+  --page-x: clamp(20px, 4vw, 48px);
+}
+
+/* ── 2. Base ────────────────────────────────────────────────────── */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--ink); color: var(--bg); }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; }
+h1, h2, h3, p { margin: 0; }
+
+main {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: calc(var(--nav-h) + 24px) var(--page-x) 96px;
+}
+
+/* ── 3. Typography ──────────────────────────────────────────────── */
+/* Rule: the bigger the text, the tighter the letter-spacing. */
+.t-hero, .t-h1, .t-h2, .t-title, .t-body { font-family: var(--font-display); }
+.t-hero  { font-size: clamp(44px, 7.4vw, 96px); font-weight: 600; letter-spacing: -0.045em; line-height: 0.96; }
+.t-h1    { font-size: clamp(36px, 5.6vw, 68px); font-weight: 600; letter-spacing: -0.04em;  line-height: 1; }
+.t-h2    { font-size: clamp(26px, 3.6vw, 40px); font-weight: 600; letter-spacing: -0.032em; line-height: 1.08; }
+.t-title { font-size: clamp(16px, 1.6vw, 19px); font-weight: 500; letter-spacing: -0.025em; line-height: 1.3; }
+.t-body  { font-size: 16px; font-weight: 400; letter-spacing: -0.02em; line-height: 1.6; color: var(--ink2); }
+.t-turn  { color: var(--ink3); }  /* second half of a headline, same size, quieter */
+.t-num   { font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+.muted   { color: var(--ink2); }
+
+/* the signature label: tiny, uppercase, tracked out */
+.eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink2);
+}
+
+/* ── 4. Buttons, pills, inputs ──────────────────────────────────── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 26px;
+  border: 0;
+  border-radius: var(--r-pill);
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  cursor: pointer;
+  transition: transform 450ms var(--ease), opacity 200ms linear, background 200ms;
+}
+.btn:hover { transform: scale(1.02); }
+.btn:disabled { opacity: 0.4; cursor: not-allowed; transform: none; }
+.btn-light { background: var(--bg2); color: var(--ink); }
+.btn-block { width: 100%; }
+
+/* selectable pills: filters, colours, sizes */
+.pill {
+  padding: 9px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-pill);
+  background: var(--bg2);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 200ms, background 200ms, color 200ms;
+}
+.pill:hover { border-color: var(--line2); }
+.pill.active { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.pill:disabled { color: var(--ink3); text-decoration: line-through; cursor: not-allowed; }
+.pills { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.input, .select {
+  display: block;
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid transparent;
+  border-radius: var(--r-btn);
+  background: var(--bg);
+  font: inherit;
+  font-size: 15px;
+  color: var(--ink);
+  outline: none;
+  transition: border-color 200ms var(--ease);
+}
+.input::placeholder { color: var(--ink3); }
+.input:focus, .select:focus { border-color: var(--line2); }
+.label { display: block; margin-bottom: 8px; font-size: 13px; color: var(--ink2); }
+
+.badge {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: var(--r-pill);
+  background: var(--bg3);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.badge-sage { background: rgba(79, 106, 102, 0.12); color: var(--sage); }
+.badge-clay { background: rgba(154, 95, 88, 0.12); color: var(--clay); }
+
+.card { background: var(--bg2); border-radius: var(--r-card); padding: 28px; }
+
+/* ── 5. Header & footer ─────────────────────────────────────────── */
+.site-header {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 50;
+  height: var(--nav-h);
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 0 var(--page-x);
+  background: var(--glass);
+  backdrop-filter: saturate(160%) blur(16px);
+  -webkit-backdrop-filter: saturate(160%) blur(16px);
+}
+.wordmark { font-size: 19px; font-weight: 700; letter-spacing: 0.02em; }
+.site-nav { display: flex; gap: 26px; flex: 1; justify-content: center; }
+.site-nav a { font-size: 15px; font-weight: 500; letter-spacing: -0.02em; transition: opacity 300ms var(--ease); }
+.site-nav a:hover, .site-nav a.current { opacity: 0.55; }
+.bag-link {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 9px 16px;
+  border-radius: var(--r-pill);
+  background: var(--ink); color: var(--bg);
+  font-size: 14px; font-weight: 500;
+}
+.bag-count {
+  display: grid; place-items: center;
+  min-width: 20px; height: 20px; padding: 0 6px;
+  border-radius: var(--r-pill);
+  background: var(--bg); color: var(--ink);
+  font-size: 12px; font-weight: 600;
+}
+
+.site-footer {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 48px var(--page-x) 40px;
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 32px;
+}
+.site-footer ul { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; font-size: 14px; color: var(--ink2); }
+.site-footer a:hover { color: var(--ink); }
+.disclaimer { grid-column: 1 / -1; font-size: 12px; color: var(--ink3); line-height: 1.6; }
+
+/* ── 6. Product grid & card ─────────────────────────────────────── */
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.product-card { display: block; }
+.product-card .photo {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  background: var(--bg2);
+  border-radius: var(--r-card);
+  overflow: hidden;
+}
+.product-card img {
+  width: 100%; height: 100%;
+  object-fit: contain;
+  padding: 2%;
+  transition: transform 700ms var(--ease);
+}
+.product-card:hover img { transform: scale(1.05); }
+.product-card .badge { position: absolute; top: 14px; left: 14px; }
+.product-card .meta { display: flex; justify-content: space-between; gap: 12px; padding: 14px 4px 0; }
+.product-card .name { font-size: 15px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.35; }
+.product-card .sub { margin-top: 3px; font-size: 13px; color: var(--ink2); }
+.product-card .price { font-size: 15px; font-weight: 500; white-space: nowrap; }
+
+/* ── 7. Page sections ───────────────────────────────────────────── */
+.page-head { padding: 40px 0 32px; }
+.page-head .eyebrow { margin-bottom: 14px; }
+.section { margin-top: clamp(72px, 10vw, 120px); }
+.section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 28px; }
+.section-head .eyebrow { margin-bottom: 12px; }
+.link-arrow { font-size: 15px; font-weight: 500; white-space: nowrap; }
+.link-arrow:hover { opacity: 0.55; }
+.empty { grid-column: 1 / -1; padding: 80px 0; text-align: center; }
+
+/* ── 8. Entrance animation ─────────────────────────────────────── */
+/* Elements with .reveal fade up once they scroll into view (see common.js). */
+.reveal { opacity: 0; transform: translateY(14px); transition: opacity 700ms var(--ease), transform 700ms var(--ease); }
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+/* ── 9. Responsive ──────────────────────────────────────────────── */
+@media (max-width: 1000px) {
+  .grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 760px) {
+  .site-nav { display: none; }
+  .site-header { justify-content: space-between; }
+  .grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .site-footer { grid-template-columns: 1fr 1fr; }
+  .site-footer > div:first-child { grid-column: 1 / -1; }
+}
+
+/* the "Student project" label next to the wordmark */
+.badge.student { margin-left: -20px; }

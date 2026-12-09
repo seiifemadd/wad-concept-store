@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!-- admin.html — PART 8 · Admin dashboard -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin — BALENCIAGA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+  <main>
+    <section class="page-head">
+      <p class="eyebrow">Store admin</p>
+      <h1 class="t-h1">Overview <span class="t-turn">— last 30 days</span></h1>
+    </section>
+
+    <!-- Four headline numbers -->
+    <div class="kpis">
+      <div class="card"><p class="eyebrow">Revenue</p><p class="kpi-value t-num" id="revenue">—</p></div>
+      <div class="card"><p class="eyebrow">Orders</p><p class="kpi-value t-num" id="orders">—</p></div>
+      <div class="card"><p class="eyebrow">Average order</p><p class="kpi-value t-num" id="aov">—</p></div>
+      <div class="card"><p class="eyebrow">Units sold</p><p class="kpi-value t-num" id="units">—</p></div>
+    </div>
+
+    <div class="admin-grid">
+      <div class="card">
+        <p class="eyebrow">Revenue per day</p>
+        <div class="chart" id="chart"></div>
+      </div>
+      <div class="card">
+        <p class="eyebrow">Top products</p>
+        <ul class="list" id="top"></ul>
+      </div>
+    </div>
+
+    <div class="admin-grid">
+      <div class="card">
+        <p class="eyebrow">Latest orders</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Order</th><th>Date</th><th>Customer</th><th>Items</th><th class="num">Total</th></tr></thead>
+            <tbody id="order-rows"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="card">
+        <p class="eyebrow">Low stock</p>
+        <ul class="list" id="low"></ul>
+      </div>
+    </div>
+  </main>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

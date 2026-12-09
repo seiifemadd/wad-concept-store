@@ -1,0 +1,101 @@
+[
+  {
+    "part": 1,
+    "name": "",
+    "studentId": "",
+    "title": "Server & data",
+    "summary": "How the backend starts, serves the site and loads the data",
+    "files": [
+      "server.js",
+      "data/store.js"
+    ]
+  },
+  {
+    "part": 2,
+    "name": "",
+    "studentId": "",
+    "title": "Products API",
+    "summary": "The URLs that return the catalogue, and the catalogue itself",
+    "files": [
+      "routes/products.js",
+      "data/products.json"
+    ]
+  },
+  {
+    "part": 3,
+    "name": "",
+    "studentId": "",
+    "title": "Orders & stats API",
+    "summary": "Placing an order, checking stock, and the admin numbers",
+    "files": [
+      "routes/orders.js",
+      "routes/stats.js"
+    ]
+  },
+  {
+    "part": 4,
+    "name": "",
+    "studentId": "",
+    "title": "Design system & layout",
+    "summary": "Colours, fonts, buttons, header, footer, product card, the bag",
+    "files": [
+      "public/css/base.css",
+      "public/js/common.js"
+    ]
+  },
+  {
+    "part": 5,
+    "name": "",
+    "studentId": "",
+    "title": "Home & team pages",
+    "summary": "The landing page and this page",
+    "files": [
+      "public/index.html",
+      "public/team.html",
+      "public/js/home.js",
+      "public/js/team.js",
+      "public/css/home.css",
+      "routes/team.js"
+    ]
+  },
+  {
+    "part": 6,
+    "name": "",
+    "studentId": "",
+    "title": "Shop & product pages",
+    "summary": "Filtering, sorting, and choosing a colour and size",
+    "files": [
+      "public/shop.html",
+      "public/product.html",
+      "public/js/shop.js",
+      "public/js/product.js",
+      "public/css/shop.css"
+    ]
+  },
+  {
+    "part": 7,
+    "name": "",
+    "studentId": "",
+    "title": "Bag & checkout",
+    "summary": "Changing quantities and sending the order to the server",
+    "files": [
+      "public/cart.html",
+      "public/checkout.html",
+      "public/js/cart.js",
+      "public/js/checkout.js",
+      "public/css/cart.css"
+    ]
+  },
+  {
+    "part": 8,
+    "name": "",
+    "studentId": "",
+    "title": "Admin dashboard",
+    "summary": "Sales numbers, the revenue chart and the latest orders",
+    "files": [
+      "public/admin.html",
+      "public/js/admin.js",
+      "public/css/admin.css"
+    ]
+  }
+]

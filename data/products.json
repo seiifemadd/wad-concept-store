@@ -1,0 +1,578 @@
+[
+  {
+    "id": "triple-s-sneakers",
+    "title": "Triple S Sneakers",
+    "collection": "Icons",
+    "category": "Sneakers",
+    "price": 6500,
+    "description": "The house icon. A layered, oversized sole built from three stacked moulds, with mesh and leather panels on top.",
+    "image": "/images/triple-s-sneakers.webp",
+    "colors": [
+      "Black",
+      "White",
+      "Beige"
+    ],
+    "sizes": [
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "stock": {
+      "Black|39": 17,
+      "Black|40": 20,
+      "Black|41": 18,
+      "Black|42": 22,
+      "Black|43": 24,
+      "Black|44": 15,
+      "Black|45": 22,
+      "White|39": 29,
+      "White|40": 21,
+      "White|41": 8,
+      "White|42": 25,
+      "White|43": 25,
+      "White|44": 10,
+      "White|45": 30,
+      "Beige|39": 12,
+      "Beige|40": 30,
+      "Beige|41": 9,
+      "Beige|42": 26,
+      "Beige|43": 11,
+      "Beige|44": 27,
+      "Beige|45": 32
+    }
+  },
+  {
+    "id": "track-shirt-trainers",
+    "title": "Track Shirt Trainers",
+    "collection": "Track",
+    "category": "Sneakers",
+    "price": 8000,
+    "description": "Technical runner with 176 panels, a sculpted sole and a laceable shirt-style upper.",
+    "image": "/images/track-shirt-trainers.webp",
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "sizes": [
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "stock": {
+      "White|39": 20,
+      "White|40": 18,
+      "White|41": 22,
+      "White|42": 24,
+      "White|43": 15,
+      "White|44": 22,
+      "White|45": 29,
+      "Black|39": 21,
+      "Black|40": 8,
+      "Black|41": 25,
+      "Black|42": 25,
+      "Black|43": 10,
+      "Black|44": 30,
+      "Black|45": 12
+    }
+  },
+  {
+    "id": "track-shirt-panelled-sneakers",
+    "title": "Track Shirt Panelled Sneakers",
+    "collection": "Track",
+    "category": "Sneakers",
+    "price": 6900,
+    "description": "A lighter take on the Track: panelled mesh upper, padded collar and a rubber outsole.",
+    "image": "/images/track-shirt-panelled-sneakers.webp",
+    "colors": [
+      "Black",
+      "Grey"
+    ],
+    "sizes": [
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "stock": {
+      "Black|39": 0,
+      "Black|40": 1,
+      "Black|41": 1,
+      "Black|42": 0,
+      "Black|43": 1,
+      "Black|44": 1,
+      "Black|45": 1,
+      "Grey|39": 0,
+      "Grey|40": 1,
+      "Grey|41": 1,
+      "Grey|42": 0,
+      "Grey|43": 1,
+      "Grey|44": 0,
+      "Grey|45": 1
+    }
+  },
+  {
+    "id": "jet-panelled-sneakers",
+    "title": "Jet Panelled Sneakers",
+    "collection": "FW26",
+    "category": "Sneakers",
+    "price": 6200,
+    "description": "Low-profile sneaker in smooth panels with a streamlined sole, made for everyday wear.",
+    "image": "/images/jet-panelled-sneakers.webp",
+    "colors": [
+      "Black",
+      "White"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "stock": {
+      "Black|36": 22,
+      "Black|37": 24,
+      "Black|38": 15,
+      "Black|39": 22,
+      "Black|40": 29,
+      "Black|41": 21,
+      "White|36": 8,
+      "White|37": 25,
+      "White|38": 25,
+      "White|39": 10,
+      "White|40": 30,
+      "White|41": 12
+    }
+  },
+  {
+    "id": "furry-slide-trainers",
+    "title": "Furry Slide Trainers",
+    "collection": "Resort",
+    "category": "Sneakers",
+    "price": 2900,
+    "description": "Slip-on trainer lined in soft faux fur. Easy on, easy off.",
+    "image": "/images/furry-slide-trainers.webp",
+    "colors": [
+      "Beige",
+      "Black"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "stock": {
+      "Beige|36": 24,
+      "Beige|37": 15,
+      "Beige|38": 22,
+      "Beige|39": 29,
+      "Beige|40": 21,
+      "Beige|41": 8,
+      "Black|36": 25,
+      "Black|37": 25,
+      "Black|38": 10,
+      "Black|39": 30,
+      "Black|40": 12,
+      "Black|41": 30
+    }
+  },
+  {
+    "id": "strike-lace-up-ankle-boots",
+    "title": "Strike Lace-Up Ankle Boots",
+    "collection": "FW26",
+    "category": "Boots",
+    "price": 7200,
+    "description": "Lace-up ankle boot in matte leather on a chunky lug sole.",
+    "image": "/images/strike-lace-up-ankle-boots.webp",
+    "colors": [
+      "Black"
+    ],
+    "sizes": [
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "stock": {
+      "Black|39": 15,
+      "Black|40": 22,
+      "Black|41": 29,
+      "Black|42": 21,
+      "Black|43": 8,
+      "Black|44": 25,
+      "Black|45": 25
+    }
+  },
+  {
+    "id": "waxed-suede-buckle-boots",
+    "title": "Waxed-Suede Buckle Boots",
+    "collection": "FW26",
+    "category": "Boots",
+    "price": 8400,
+    "description": "Waxed suede boot with oversized buckle straps and a square toe.",
+    "image": "/images/waxed-suede-buckle-boots.webp",
+    "colors": [
+      "Black",
+      "Chocolate"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "stock": {
+      "Black|36": 1,
+      "Black|37": 1,
+      "Black|38": 1,
+      "Black|39": 0,
+      "Black|40": 1,
+      "Black|41": 1,
+      "Chocolate|36": 0,
+      "Chocolate|37": 1,
+      "Chocolate|38": 0,
+      "Chocolate|39": 1,
+      "Chocolate|40": 0,
+      "Chocolate|41": 1
+    }
+  },
+  {
+    "id": "graphic-print-short-sleeve-hoodie",
+    "title": "Graphic-Print Short-Sleeve Hoodie",
+    "collection": "FW26",
+    "category": "Ready to Wear",
+    "price": 3500,
+    "description": "Heavy cotton fleece hoodie with short sleeves and a washed graphic print.",
+    "image": "/images/graphic-print-short-sleeve-hoodie.webp",
+    "colors": [
+      "Black",
+      "Washed Grey"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": {
+      "Black|XS": 29,
+      "Black|S": 21,
+      "Black|M": 8,
+      "Black|L": 25,
+      "Black|XL": 25,
+      "Washed Grey|XS": 10,
+      "Washed Grey|S": 30,
+      "Washed Grey|M": 12,
+      "Washed Grey|L": 30,
+      "Washed Grey|XL": 9
+    }
+  },
+  {
+    "id": "song-of-the-highest-tower-t-shirt",
+    "title": "Song Of The Highest Tower T-Shirt",
+    "collection": "FW26",
+    "category": "Ready to Wear",
+    "price": 2100,
+    "description": "Boxy cotton jersey tee with a printed lyric graphic from the FW26 show.",
+    "image": "/images/song-of-the-highest-tower-t-shirt.webp",
+    "colors": [
+      "Ecru",
+      "Black"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": {
+      "Ecru|XS": 21,
+      "Ecru|S": 8,
+      "Ecru|M": 25,
+      "Ecru|L": 25,
+      "Ecru|XL": 10,
+      "Black|XS": 30,
+      "Black|S": 12,
+      "Black|M": 30,
+      "Black|L": 9,
+      "Black|XL": 26
+    }
+  },
+  {
+    "id": "logo-print-t-shirt",
+    "title": "Logo-Print T-Shirt",
+    "collection": "Core",
+    "category": "Ready to Wear",
+    "price": 1800,
+    "description": "The everyday logo tee in heavyweight cotton jersey, cut oversized.",
+    "image": "/images/logo-print-t-shirt.webp",
+    "colors": [
+      "Black",
+      "White"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": {
+      "Black|XS": 8,
+      "Black|S": 25,
+      "Black|M": 25,
+      "Black|L": 10,
+      "Black|XL": 30,
+      "White|XS": 12,
+      "White|S": 30,
+      "White|M": 9,
+      "White|L": 26,
+      "White|XL": 11
+    }
+  },
+  {
+    "id": "tie-dye-graphic-print-t-shirt",
+    "title": "Tie-Dye Graphic-Print T-Shirt",
+    "collection": "Resort",
+    "category": "Ready to Wear",
+    "price": 1950,
+    "description": "Hand-dyed cotton tee with a faded graphic print. No two are exactly alike.",
+    "image": "/images/tie-dye-graphic-print-t-shirt.webp",
+    "colors": [
+      "Blue",
+      "Black"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": {
+      "Blue|XS": 25,
+      "Blue|S": 25,
+      "Blue|M": 10,
+      "Blue|L": 30,
+      "Blue|XL": 12,
+      "Black|XS": 30,
+      "Black|S": 9,
+      "Black|M": 26,
+      "Black|L": 11,
+      "Black|XL": 27
+    }
+  },
+  {
+    "id": "logo-print-t-shirt-women",
+    "title": "Logo-Print T-Shirt — Women",
+    "collection": "Core",
+    "category": "Ready to Wear",
+    "price": 1600,
+    "description": "Fitted logo tee in soft cotton jersey with a crew neck.",
+    "image": "/images/logo-print-t-shirt-women.webp",
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": {
+      "White|XS": 25,
+      "White|S": 10,
+      "White|M": 30,
+      "White|L": 12,
+      "Black|XS": 30,
+      "Black|S": 9,
+      "Black|M": 26,
+      "Black|L": 11
+    }
+  },
+  {
+    "id": "faded-denim-shorts",
+    "title": "Faded Denim Shorts",
+    "collection": "Resort",
+    "category": "Ready to Wear",
+    "price": 2600,
+    "description": "Relaxed denim shorts with a sun-faded wash and raw hems.",
+    "image": "/images/faded-denim-shorts.webp",
+    "colors": [
+      "Washed Blue",
+      "Black"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": {
+      "Washed Blue|XS": 0,
+      "Washed Blue|S": 1,
+      "Washed Blue|M": 0,
+      "Washed Blue|L": 1,
+      "Washed Blue|XL": 0,
+      "Black|XS": 1,
+      "Black|S": 0,
+      "Black|M": 1,
+      "Black|L": 1,
+      "Black|XL": 1
+    }
+  },
+  {
+    "id": "bodies-logo-print-swim-shorts",
+    "title": "Bodies Logo-Print Swim Shorts",
+    "collection": "Resort",
+    "category": "Ready to Wear",
+    "price": 1900,
+    "description": "Quick-dry swim shorts with an elastic waist and an all-over print.",
+    "image": "/images/bodies-logo-print-swim-shorts.webp",
+    "colors": [
+      "Black",
+      "Navy"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": {
+      "Black|XS": 0,
+      "Black|S": 0,
+      "Black|M": 0,
+      "Black|L": 0,
+      "Black|XL": 0,
+      "Navy|XS": 0,
+      "Navy|S": 0,
+      "Navy|M": 0,
+      "Navy|L": 0,
+      "Navy|XL": 0
+    }
+  },
+  {
+    "id": "belted-cotton-shirt",
+    "title": "Belted Cotton Shirt",
+    "collection": "Tailoring",
+    "category": "Ready to Wear",
+    "price": 3200,
+    "description": "Crisp cotton poplin shirt cinched with a self-tie belt at the waist.",
+    "image": "/images/belted-cotton-shirt.webp",
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": {
+      "White|XS": 12,
+      "White|S": 30,
+      "White|M": 9,
+      "White|L": 26,
+      "Black|XS": 11,
+      "Black|S": 27,
+      "Black|M": 32,
+      "Black|L": 29
+    }
+  },
+  {
+    "id": "draped-glittered-mini-dress",
+    "title": "Draped Glittered Mini Dress",
+    "collection": "Eveningwear",
+    "category": "Ready to Wear",
+    "price": 4200,
+    "description": "Draped mini dress in glittered jersey for evening.",
+    "image": "/images/draped-glittered-mini-dress.webp",
+    "colors": [
+      "Black",
+      "Silver"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": {
+      "Black|XS": 30,
+      "Black|S": 9,
+      "Black|M": 26,
+      "Black|L": 11,
+      "Silver|XS": 27,
+      "Silver|S": 32,
+      "Silver|M": 29,
+      "Silver|L": 28
+    }
+  },
+  {
+    "id": "rodeo-small-linen-and-leather-tote",
+    "title": "Rodeo Small Linen & Leather Tote",
+    "collection": "Bags",
+    "category": "Bags",
+    "price": 12000,
+    "description": "Small structured tote in linen with leather handles and a hanging key charm.",
+    "image": "/images/rodeo-small-linen-and-leather-tote.webp",
+    "colors": [
+      "Beige",
+      "Black"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "stock": {
+      "Beige|One Size": 0,
+      "Black|One Size": 1
+    }
+  },
+  {
+    "id": "0096-sunglasses",
+    "title": "0096 Sunglasses",
+    "collection": "Accessories",
+    "category": "Accessories",
+    "price": 2400,
+    "description": "Rectangular acetate frames with tinted lenses and a logo on the temple.",
+    "image": "/images/0096-sunglasses.webp",
+    "colors": [
+      "Black",
+      "Havana"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "stock": {
+      "Black|One Size": 26,
+      "Havana|One Size": 11
+    }
+  }
+]
